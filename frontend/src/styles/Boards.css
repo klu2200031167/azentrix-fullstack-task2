@@ -1,0 +1,119 @@
+.boards-container {
+  min-height: 100vh;
+  background: #f4f6f9;
+  padding: 30px;
+}
+
+/* Header */
+
+.boards-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.boards-title {
+  color: #2563eb;
+  font-size: 32px;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* Logout Button */
+
+.logout-btn {
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  background-color: #dc2626;
+}
+
+/* Create Board Section */
+
+.create-board {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.create-board input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+}
+
+.create-board input:focus {
+  border-color: #2563eb;
+}
+
+.create-board button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.create-board button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Board Grid */
+
+.board-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* Board Card */
+
+.board-card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.board-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 8px 18px rgba(37, 99, 235, 0.15);
+}
+
+.board-card h3 {
+  color: #2563eb;
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+
+.board-card p {
+  color: #555;
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+/* Empty State */
+
+.no-boards {
+  text-align: center;
+  color: #6b7280;
+  margin-top: 40px;
+  font-size: 18px;
+}
